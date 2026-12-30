@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alfa Homes Responsiveness</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#1F6FAE;--gray:#5A5D66;--gold:#B08D2C;--gold2:#EFE6CC;--ink:#1d2433;--bg:#F6F4EF;--line:#E4DFD3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:36px 22px 48px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+header img{height:62px}
+header .tag{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gray)}
+h1{font:600 clamp(34px,5vw,52px)/1.08 'Cormorant Garamond',serif;margin:0 0 10px}
+.rule{width:64px;height:3px;background:var(--gold);margin:0 0 18px}
+.lead{font-size:18px;color:var(--gray);max-width:680px;margin:0 0 28px}
+.hero{background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:14px;padding:30px;display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center;box-shadow:0 10px 30px rgba(29,36,51,.06)}
+.ring{width:190px;height:190px;position:relative}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring b{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font:700 44px/1 'Cormorant Garamond',serif;color:var(--blue)}
+.ring b small{font:500 12px Inter,sans-serif;color:var(--gray);letter-spacing:.08em;text-transform:uppercase;margin-top:6px}
+.hero h2{font:600 28px/1.2 'Cormorant Garamond',serif;margin:0 0 8px}
+.hero p{margin:0;color:var(--gray)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:18px 0 0}
+.card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:12px;padding:18px}
+.card strong{display:block;font:700 36px/1.05 'Cormorant Garamond',serif;color:var(--ink)}
+.card span{font-size:13.5px;color:var(--gray)}
+section{margin-top:34px}
+section h3{font:600 26px 'Cormorant Garamond',serif;margin:0 0 12px}
+.months{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.mrow{display:grid;grid-template-columns:120px 1fr 70px;gap:12px;align-items:center;padding:7px 0}
+.bar{height:14px;background:var(--gold2);border-radius:8px;position:relative;overflow:hidden}
+.bar i{position:absolute;inset:0 auto 0 0;background:var(--blue);border-radius:8px}
+.goal{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--gold)}
+.mrow b{text-align:right}
+.stack{display:flex;height:22px;border-radius:11px;overflow:hidden;margin:0 0 14px}.stack i{display:block;height:100%}
+.brow{display:grid;grid-template-columns:18px 84px 1fr;gap:10px;align-items:baseline;padding:6px 0;border-top:1px solid var(--line)}.brow:first-child{border-top:0}.brow s{width:12px;height:12px;border-radius:3px;display:inline-block;text-decoration:none}.brow b{font:700 24px 'Cormorant Garamond',serif}.brow span{color:var(--gray);font-size:14.5px}
+.shots{display:grid;gap:22px}.shots figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}.shots img{display:block;width:100%;height:auto;border-bottom:1px solid var(--line)}.shots figcaption{padding:14px 18px;font-size:14.5px;color:var(--gray)}.shots figcaption b{color:var(--ink)}
+.promise{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.promise div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}
+.promise h4{margin:0 0 6px;font:600 20px 'Cormorant Garamond',serif;color:var(--blue)}
+.promise p{margin:0;font-size:14.5px;color:var(--gray)}
+.note{font-size:12.5px;color:var(--gray);margin-top:26px;border-top:1px solid var(--line);padding-top:14px}
+.cta{display:inline-block;margin-top:22px;background:var(--blue);color:#fff;text-decoration:none;padding:12px 20px;border-radius:10px;font-weight:600}
+@media(max-width:640px){.hero{grid-template-columns:1fr;justify-items:center;text-align:center}}
+/* compact card for embedding on the website: add ?embed=1 to the link */
+body.embed{background:transparent}
+body.embed .wrap{padding:0;max-width:none}
+body.embed header,body.embed h1,body.embed .rule,body.embed .lead,body.embed section,body.embed .cta{display:none}
+body.embed .hero{box-shadow:none;padding:20px;gap:20px}
+body.embed .ring{width:140px;height:140px}
+body.embed .ring b{font-size:38px}
+body.embed .note{margin-top:10px;border:0;padding:0 4px}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <header><img src="logo.png" alt="Alfa Homes Community Association Management"><span class="tag">Responsiveness, measured</span></header>
+ <h1>We answer. And when we can't, we call back.</h1>
+ <div class="rule"></div>
+ <p class="lead">The most common reason boards switch management companies is unanswered calls and emails. We track our phone responsiveness automatically, every day, and publish it here.</p>
+ <div class="hero">
+  <div class="ring"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" fill="none" stroke="#EFE6CC" stroke-width="12"/><circle id="arc" cx="60" cy="60" r="52" fill="none" stroke="#1F6FAE" stroke-width="12" stroke-linecap="round" stroke-dasharray="0 327"/></svg><b><span id="rate">–</span><small>responded</small></b></div>
+  <div><h2>of callers reach a person or get a call back within 2 business days</h2><p id="sub">Alfa Homes main line.</p></div>
+ </div>
+ <div class="cards">
+  <div class="card"><strong id="live">–</strong><span>of calls are answered live by a member of our team. No phone tree maze, no full voicemail box.</span></div>
+  <div class="card"><strong id="med">–</strong><span>is the typical wait for a call back when we do miss a call. Not days. Minutes.</span></div>
+  <div class="card"><strong id="calls">–</strong><span>calls from homeowners, board members and vendors in the last 90 days, every one tracked.</span></div>
+ </div>
+ <section><h3>What Happens When You Call Us</h3>
+  <div class="months"><p style="margin:0 0 12px;color:#5A5D66">Of all calls to our office:</p>
+   <div class="stack" id="stackbar"></div>
+   <div id="brows"></div></div>
+ </section>
+ <section id="msec" hidden><h3>Month by Month</h3><p style="margin:-4px 0 10px;color:#5A5D66;font-size:14.5px">The share of callers who reached a person or got a call back within 2 business days. The gold line is our 95% goal.</p><div class="months" id="months"></div></section>
+ <section><h3>Our Standard</h3><div class="promise">
+  <div><h4>Every call returned</h4><p>If we miss your call, a member of our team calls you back by the end of the second business day, and usually within minutes.</p></div>
+  <div><h4>Measured, not promised</h4><p>These numbers come straight from our phone system. Nobody types them in, and they update every day.</p></div>
+  <div><h4>Held to a 95% goal</h4><p>Our target is that at least 95% of callers reach a person or get a call back within two business days.</p></div>
+ </div></section>
+ <section><h3>Inside Our System</h3><p style="margin:-4px 0 14px;color:#5A5D66;font-size:14.5px">The tools our team uses every day to make sure nothing falls through the cracks. Screens show sample data.</p>
+  <div class="shots">
+   <figure><img src="inside-tickets.png" alt="Ticket list showing each request's due date, status, owner and next step"><figcaption><b>Every request becomes a ticket.</b> Each one has a status, a due date, an owner on our team and a next step. "Waiting on Vendor" or "Waiting on Board" shows exactly who owes the next action, and overdue items are flagged every morning.</figcaption></figure>
+   <figure><img src="inside-ticket.png" alt="A ticket with its required next step and time-stamped timeline"><figcaption><b>Nothing moves without a next step.</b> Our team cannot update a ticket without writing down what happens next and when. Every update is time-stamped with who made it, so no one has to chase us for an answer.</figcaption></figure>
+   <figure><img src="inside-report.png" alt="A weekly board update email"><figcaption><b>Your board hears from us every Friday.</b> A weekly update for each community: calls and emails handled, requests opened and resolved, architectural requests, work orders, violations, highlights and what is coming up next.</figcaption></figure>
+  </div></section>
+ <section><h3>How We Measure It</h3><div class="promise">
+  <div><h4>Every call counts</h4><p>Every call to our main line is logged automatically by our phone system, day or night, including weekends.</p></div>
+  <div><h4>A miss only counts once we fix it</h4><p>A missed call counts as handled only when we call that person back, or answer their next call, by 5 PM on the second business day.</p></div>
+  <div><h4>Spam is left out</h4><p>Robocalls and callers who hang up at the phone menu are not counted.</p></div>
+ </div></section>
+ <p class="note" id="note">Business days are Monday to Friday, excluding office holidays. A call after hours or on a weekend starts the clock on the next business day.</p>
+</div>
+<script>
+if(/[?&]embed=1/.test(location.search))document.body.classList.add('embed');
+const mname=k=>new Date(k+'-15T12:00:00').toLocaleDateString('en-US',{month:'long',year:'numeric'});
+fetch('stats.json',{cache:'no-store'}).then(r=>r.json()).then(s=>{
+ const a=s.last90&&s.last90.rate!=null?s.last90:s.last30&&s.last30.rate!=null?s.last30:s.sinceTracking;if(!a||a.rate==null)return;
+ const C=2*Math.PI*52;document.getElementById('arc').setAttribute('stroke-dasharray',`${C*a.rate/100} ${C}`);
+ const d1=n=>(Math.round(n*10)/10).toFixed(1);document.getElementById('rate').textContent=d1(a.rate)+'%';
+ const m=a.medianCallbackMin;document.getElementById('med').textContent=m==null?'–':m<60?m+' min':(Math.round(m/6)/10)+' hrs';
+ document.getElementById('live').textContent=d1(a.answeredLive/a.calls*100)+'%';
+ document.getElementById('calls').textContent=a.calls.toLocaleString();
+ const per=a===s.last90?'the last 90 days':a===s.last30?'the last 30 days':'since tracking began';document.getElementById('sub').textContent=`In ${per}, ${(a.answeredLive+a.returnedOnTime).toLocaleString()} of ${a.calls.toLocaleString()} calls to our office were answered by a person or returned within two business days.`;
+ {const P=n=>a.calls?n/a.calls*100:0,later=a.late+a.notReturned,m2=a.medianCallbackMin,mt=m2==null?'':m2<60?` (typically within ${m2} minutes)`:'';
+  const segs=[[a.answeredLive,'#1F6FAE','answered live by a person on our team'],[a.returnedOnTime,'#B08D2C','missed, then called back within 2 business days'+mt],[later,'#C9CCD3','not reached within 2 business days']];
+  document.getElementById('stackbar').innerHTML=segs.map(([n,c])=>`<i style="width:${P(n)}%;background:${c}"></i>`).join('');
+  document.getElementById('brows').innerHTML=segs.map(([n,c,t])=>`<div class="brow"><s style="background:${c}"></s><b>${d1(P(n))}%</b><span>${t}</span></div>`).join('');}
+ const ms=(s.months||[]).filter(x=>x.rate!=null).slice(-(s.showMonths||3));
+ if(ms.length){document.getElementById('msec').hidden=false;document.getElementById('months').innerHTML=ms.map(x=>`<div class="mrow"><span>${mname(x.month)}${x.partial?' <small style="color:#5A5D66">(partial)</small>':''}</span><div class="bar"><i style="width:${x.rate}%"></i><span class="goal" style="left:${s.goal||95}%" title="Goal"></span></div><b>${(Math.round(x.rate*10)/10).toFixed(1)}%</b></div>`).join('')}
+ const u=new Date(s.updated);document.getElementById('note').textContent+=` Updated ${u.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})}.`;
+}).catch(()=>{});
+</script>
+</body>
+</html>

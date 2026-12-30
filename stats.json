@@ -1,0 +1,167 @@
+{
+ "updated": "2026-12-29T14:23-05:00",
+ "trackingSince": "2026-03-02",
+ "goal": 95,
+ "last30": {
+  "calls": 217,
+  "answeredLive": 150,
+  "returnedOnTime": 57,
+  "late": 1,
+  "notReturned": 9,
+  "rate": 95.4,
+  "liveRate": 69.1,
+  "medianCallbackMin": 12
+ },
+ "last90": {
+  "calls": 666,
+  "answeredLive": 451,
+  "returnedOnTime": 190,
+  "late": 4,
+  "notReturned": 21,
+  "rate": 96.2,
+  "liveRate": 67.7,
+  "medianCallbackMin": 14
+ },
+ "monthToDate": {
+  "calls": 212,
+  "answeredLive": 146,
+  "returnedOnTime": 56,
+  "late": 1,
+  "notReturned": 9,
+  "rate": 95.3,
+  "liveRate": 68.9,
+  "medianCallbackMin": 14
+ },
+ "sinceTracking": {
+  "calls": 2354,
+  "answeredLive": 1340,
+  "returnedOnTime": 745,
+  "late": 122,
+  "notReturned": 147,
+  "rate": 88.6,
+  "liveRate": 56.9,
+  "medianCallbackMin": 17
+ },
+ "months": [
+  {
+   "calls": 151,
+   "answeredLive": 45,
+   "returnedOnTime": 56,
+   "late": 23,
+   "notReturned": 27,
+   "rate": 66.9,
+   "liveRate": 29.8,
+   "medianCallbackMin": 1209,
+   "month": "2026-03",
+   "partial": true
+  },
+  {
+   "calls": 276,
+   "answeredLive": 117,
+   "returnedOnTime": 74,
+   "late": 53,
+   "notReturned": 32,
+   "rate": 69.2,
+   "liveRate": 42.4,
+   "medianCallbackMin": 80,
+   "month": "2026-04",
+   "partial": false
+  },
+  {
+   "calls": 276,
+   "answeredLive": 181,
+   "returnedOnTime": 58,
+   "late": 13,
+   "notReturned": 24,
+   "rate": 86.6,
+   "liveRate": 65.6,
+   "medianCallbackMin": 16,
+   "month": "2026-05",
+   "partial": false
+  },
+  {
+   "calls": 208,
+   "answeredLive": 131,
+   "returnedOnTime": 59,
+   "late": 5,
+   "notReturned": 13,
+   "rate": 91.3,
+   "liveRate": 63.0,
+   "medianCallbackMin": 21,
+   "month": "2026-06",
+   "partial": false
+  },
+  {
+   "calls": 257,
+   "answeredLive": 122,
+   "returnedOnTime": 120,
+   "late": 9,
+   "notReturned": 6,
+   "rate": 94.2,
+   "liveRate": 47.5,
+   "medianCallbackMin": 13,
+   "month": "2026-07",
+   "partial": false
+  },
+  {
+   "calls": 277,
+   "answeredLive": 164,
+   "returnedOnTime": 93,
+   "late": 6,
+   "notReturned": 14,
+   "rate": 92.8,
+   "liveRate": 59.2,
+   "medianCallbackMin": 9,
+   "month": "2026-08",
+   "partial": false
+  },
+  {
+   "calls": 247,
+   "answeredLive": 133,
+   "returnedOnTime": 95,
+   "late": 9,
+   "notReturned": 10,
+   "rate": 92.3,
+   "liveRate": 53.8,
+   "medianCallbackMin": 23,
+   "month": "2026-09",
+   "partial": false
+  },
+  {
+   "calls": 283,
+   "answeredLive": 193,
+   "returnedOnTime": 80,
+   "late": 2,
+   "notReturned": 8,
+   "rate": 96.5,
+   "liveRate": 68.2,
+   "medianCallbackMin": 20,
+   "month": "2026-10",
+   "partial": false
+  },
+  {
+   "calls": 167,
+   "answeredLive": 108,
+   "returnedOnTime": 54,
+   "late": 1,
+   "notReturned": 4,
+   "rate": 97.0,
+   "liveRate": 64.7,
+   "medianCallbackMin": 9,
+   "month": "2026-11",
+   "partial": false
+  },
+  {
+   "calls": 212,
+   "answeredLive": 146,
+   "returnedOnTime": 56,
+   "late": 1,
+   "notReturned": 9,
+   "rate": 95.3,
+   "liveRate": 68.9,
+   "medianCallbackMin": 14,
+   "month": "2026-12",
+   "partial": true
+  }
+ ]
+}
