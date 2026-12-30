@@ -1,41 +1,41 @@
 {
- "updated": "2026-12-29T14:23-05:00",
+ "updated": "2026-12-29T21:35-05:00",
  "trackingSince": "2026-03-02",
  "goal": 95,
  "last30": {
-  "calls": 217,
-  "answeredLive": 150,
-  "returnedOnTime": 57,
+  "calls": 219,
+  "answeredLive": 151,
+  "returnedOnTime": 58,
   "late": 1,
   "notReturned": 9,
   "rate": 95.4,
-  "liveRate": 69.1,
+  "liveRate": 68.9,
   "medianCallbackMin": 12
  },
  "last90": {
-  "calls": 666,
-  "answeredLive": 451,
-  "returnedOnTime": 190,
+  "calls": 664,
+  "answeredLive": 448,
+  "returnedOnTime": 191,
   "late": 4,
   "notReturned": 21,
   "rate": 96.2,
-  "liveRate": 67.7,
+  "liveRate": 67.5,
   "medianCallbackMin": 14
  },
  "monthToDate": {
-  "calls": 212,
-  "answeredLive": 146,
-  "returnedOnTime": 56,
+  "calls": 214,
+  "answeredLive": 147,
+  "returnedOnTime": 57,
   "late": 1,
   "notReturned": 9,
   "rate": 95.3,
-  "liveRate": 68.9,
-  "medianCallbackMin": 14
+  "liveRate": 68.7,
+  "medianCallbackMin": 12
  },
  "sinceTracking": {
-  "calls": 2354,
-  "answeredLive": 1340,
-  "returnedOnTime": 745,
+  "calls": 2356,
+  "answeredLive": 1341,
+  "returnedOnTime": 746,
   "late": 122,
   "notReturned": 147,
   "rate": 88.6,
@@ -152,14 +152,14 @@
    "partial": false
   },
   {
-   "calls": 212,
-   "answeredLive": 146,
-   "returnedOnTime": 56,
+   "calls": 214,
+   "answeredLive": 147,
+   "returnedOnTime": 57,
    "late": 1,
    "notReturned": 9,
    "rate": 95.3,
-   "liveRate": 68.9,
-   "medianCallbackMin": 14,
+   "liveRate": 68.7,
+   "medianCallbackMin": 12,
    "month": "2026-12",
    "partial": true
   }
