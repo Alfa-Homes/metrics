@@ -1,16 +1,16 @@
 {
- "updated": "2027-01-01T06:14-05:00",
+ "updated": "2027-01-02T06:14-05:00",
  "trackingSince": "2026-03-02",
  "goal": 95,
  "last30": {
-  "calls": 204,
-  "answeredLive": 138,
-  "returnedOnTime": 54,
+  "calls": 194,
+  "answeredLive": 130,
+  "returnedOnTime": 52,
   "late": 1,
   "notReturned": 11,
-  "rate": 94.1,
-  "liveRate": 67.6,
-  "medianCallbackMin": 12
+  "rate": 93.8,
+  "liveRate": 67.0,
+  "medianCallbackMin": 11
  },
  "last90": {
   "calls": 644,
